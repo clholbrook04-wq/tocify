@@ -24,7 +24,7 @@ papers you most want to see. Plain language is fine. For example:
 
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
+I am interested in how pregnancy and birth affects development. I am most interested in how premature birth relates to disorders of development, like language, learning, and cognitive disorders. I am interested in longitudinal studies. 
 
 ## Journals
 
